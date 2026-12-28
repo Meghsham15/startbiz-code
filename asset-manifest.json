@@ -1,8 +1,8 @@
 {
   "files": {
     "main.css": "/startbiz-code/static/css/main.2f6e4b52.css",
-    "main.js": "/startbiz-code/static/js/main.39499fc1.js",
-    "static/js/437.01f5c628.chunk.js": "/startbiz-code/static/js/437.01f5c628.chunk.js",
+    "main.js": "/startbiz-code/static/js/main.8805394f.js",
+    "static/js/437.4c21e65b.chunk.js": "/startbiz-code/static/js/437.4c21e65b.chunk.js",
     "static/js/971.9d0adda7.chunk.js": "/startbiz-code/static/js/971.9d0adda7.chunk.js",
     "static/js/284.4a9c9b9e.chunk.js": "/startbiz-code/static/js/284.4a9c9b9e.chunk.js",
     "static/js/564.c991ff91.chunk.js": "/startbiz-code/static/js/564.c991ff91.chunk.js",
@@ -17,8 +17,8 @@
     "static/js/770.c06d9a40.chunk.js": "/startbiz-code/static/js/770.c06d9a40.chunk.js",
     "index.html": "/startbiz-code/index.html",
     "main.2f6e4b52.css.map": "/startbiz-code/static/css/main.2f6e4b52.css.map",
-    "main.39499fc1.js.map": "/startbiz-code/static/js/main.39499fc1.js.map",
-    "437.01f5c628.chunk.js.map": "/startbiz-code/static/js/437.01f5c628.chunk.js.map",
+    "main.8805394f.js.map": "/startbiz-code/static/js/main.8805394f.js.map",
+    "437.4c21e65b.chunk.js.map": "/startbiz-code/static/js/437.4c21e65b.chunk.js.map",
     "971.9d0adda7.chunk.js.map": "/startbiz-code/static/js/971.9d0adda7.chunk.js.map",
     "284.4a9c9b9e.chunk.js.map": "/startbiz-code/static/js/284.4a9c9b9e.chunk.js.map",
     "564.c991ff91.chunk.js.map": "/startbiz-code/static/js/564.c991ff91.chunk.js.map",
@@ -34,6 +34,6 @@
   },
   "entrypoints": [
     "static/css/main.2f6e4b52.css",
-    "static/js/main.39499fc1.js"
+    "static/js/main.8805394f.js"
   ]
 }
