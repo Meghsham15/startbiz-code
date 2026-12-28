@@ -314,15 +314,15 @@ export const services = [
     summary:
       'Trademark registration protects your business name, logo, brand name, and tagline. Get expert trademark registration support from startbiz.in business consulting services.',
     about:
-      'Trademark म्हणजे काय? Trademark (TM) हे तुमच्या व्यवसायाचे नाव, लोगो, ब्रँड नाव, टॅगलाइन किंवा चिन्ह यांचे कायदेशीर संरक्षण करते. त्यामुळे इतर कोणीही तुमचा ब्रँड वापरू शकत नाही.',
+      'What is a trademark? A trademark (TM) legally protects your business name, logo, brand name, tagline, or symbol, so that no one else can use your brand.',
     points: [
       'Brand Protection',
       'Exclusive Legal Rights',
-      'Brand Value वाढते',
-      'Copying पासून संरक्षण',
-      'Customer Trust वाढतो',
-      '® Symbol वापरण्याचा अधिकार',
-      'Business Expansion साठी उपयुक्त',
+      'Increased Brand Value',
+      'Protection Against Copying',
+      'Increased Customer Trust',
+      'Right to Use the ® Symbol',
+      'Supports Business Expansion',
     ],
     whoCanApply: [
       'Proprietorship Firm',
@@ -336,16 +336,16 @@ export const services = [
     documents: [
       'PAN Card',
       'Aadhaar Card',
-      'Logo (असल्यास)',
+      'Logo (if applicable)',
       'Business Registration Proof',
       'Address Proof',
-      'MSME Certificate (असल्यास)',
+      'MSME Certificate (if applicable)',
     ],
     process: [
       'Trademark Search',
       'Application Filing',
       'Government Examination',
-      'Objection Reply (असल्यास)',
+      'Objection Reply (if applicable)',
       'Journal Publication',
       'Trademark Registration Certificate',
     ],
@@ -358,16 +358,16 @@ export const services = [
     summary:
       'ISO certification demonstrates your business quality and reliability. startbiz.in helps startups and MSMEs obtain ISO certification for tenders, trust, and market growth.',
     about:
-      'ISO Certification म्हणजे काय? ISO (International Organization for Standardization) Certification हे तुमच्या व्यवसायाच्या गुणवत्ता, कार्यपद्धती आणि विश्वासार्हतेचे आंतरराष्ट्रीय प्रमाणपत्र आहे. यामुळे ग्राहकांचा विश्वास वाढतो आणि व्यवसायाची प्रतिमा मजबूत होते.',
+      'What is ISO certification? ISO (International Organization for Standardization) certification is international recognition of the quality, processes, and reliability of your business. It builds customer trust and strengthens your business image.',
     points: [
       'International Recognition',
-      'Customer Trust वाढतो',
-      'Business Credibility वाढते',
-      'Government & Private Tenders साठी उपयुक्त',
+      'Increased Customer Trust',
+      'Improved Business Credibility',
+      'Useful for Government & Private Tenders',
       'Better Quality Management',
-      'Risk Management सुधारते',
-      'Market Expansion साठी मदत',
-      'Competitive Advantage मिळतो',
+      'Improved Risk Management',
+      'Supports Market Expansion',
+      'Competitive Advantage',
     ],
     types: [
       'ISO 9001 – Quality Management System',
@@ -390,7 +390,7 @@ export const services = [
       'PAN Card',
       'Aadhaar Card',
       'Business Registration Proof',
-      'GST Certificate (असल्यास)',
+      'GST Certificate (if applicable)',
       'Address Proof',
       'Company Profile / Business Details',
     ],
@@ -411,15 +411,15 @@ export const services = [
     summary:
       'IEC (Import Export Code) is required to import or export from India. Get Import Export registration with DGFT filing support from startbiz.in business consulting experts.',
     about:
-      'IEC (Import Export Code) म्हणजे काय? IEC (Import Export Code) हा 10 अंकी युनिक कोड आहे जो भारतातून वस्तू किंवा सेवा Import (आयात) आणि Export (निर्यात) करण्यासाठी आवश्यक असतो. हा कोड DGFT (Directorate General of Foreign Trade) द्वारे जारी केला जातो.',
+      'What is an IEC (Import Export Code)? An IEC is a unique 10-digit code required to import or export goods and services from India. It is issued by the DGFT (Directorate General of Foreign Trade).',
     points: [
-      'जागतिक बाजारपेठेत व्यवसाय विस्तार',
-      'Import & Export करण्याचा कायदेशीर अधिकार',
-      'आंतरराष्ट्रीय ग्राहक मिळवण्याची संधी',
-      'Government Export Benefits मिळतात',
-      'Online Selling (Amazon, Alibaba, eBay) साठी उपयुक्त',
-      'Business Credibility वाढते',
-      'Foreign Currency Transactions साठी आवश्यक',
+      'Business Expansion into Global Markets',
+      'Legal Right to Import & Export',
+      'Opportunity to Reach International Customers',
+      'Access to Government Export Benefits',
+      'Useful for Online Selling (Amazon, Alibaba, eBay)',
+      'Improved Business Credibility',
+      'Required for Foreign Currency Transactions',
     ],
     whoCanApply: [
       'Proprietorship Firm',
@@ -437,7 +437,7 @@ export const services = [
       'Passport Size Photo',
       'Business Address Proof',
       'Bank Cancelled Cheque / Bank Certificate',
-      'GST Certificate (असल्यास)',
+      'GST Certificate (if applicable)',
     ],
     process: [
       'Document Collection',
@@ -447,10 +447,10 @@ export const services = [
       'Certificate Issued',
     ],
     whyNeeded: [
-      'International Business साठी',
-      'Import-Export Operations साठी',
-      'Foreign Payments Receive करण्यासाठी',
-      'Business Growth आणि Global Expansion साठी',
+      'For International Business',
+      'For Import-Export Operations',
+      'To Receive Foreign Payments',
+      'For Business Growth and Global Expansion',
     ],
   },
 ];
